@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Clases de francés personalizadas para todos los niveles. Aprende francés con profesores nativos y certificados. Método dinámico y efectivo.">
+    <meta name="keywords" content="clases de francés, aprender francés, francés online, profesor de francés, cursos de francés">
+    <meta name="author" content="Academia de Francés">
+    
+    <meta property="og:title" content="Clases de Francés - Aprende con Expertos Nativos">
+    <meta property="og:description" content="Clases personalizadas de francés para todos los niveles. Método efectivo con profesores certificados.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1200&h=630&fit=crop">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Clases de Francés - Aprende con Expertos Nativos">
+    <meta name="twitter:description" content="Clases personalizadas de francés para todos los niveles.">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Academia de Francés",
+      "description": "Clases de francés personalizadas para todos los niveles",
+      "url": "https://tudominio.com",
+      "telephone": "+54-9-11-XXXX-XXXX",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Buenos Aires",
+        "addressCountry": "AR"
+      }
+    }
+    </script>
+    
+    <title>Clases de Francés | Aprende Francés con Profesores Nativos</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --navy: #0A1128;
+            --gold: #E6B325;
+            --cream: #FAF6F0;
+            --burgundy: #8B2635;
+            --accent: #4A90E2;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            color: var(--navy);
+            line-height: 1.6;
+            background: var(--cream);
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 17, 40, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 1.5rem 5%;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(230, 179, 37, 0.2);
+        }
+
+        .nav-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--gold);
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            padding-top: 80px;
+            background: linear-gradient(135deg, #0A1128 0%, #1a2456 100%);
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(230, 179, 37, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(74, 144, 226, 0.1) 0%, transparent 50%);
+            animation: breathe 8s ease-in-out infinite;
+        }
+
+        @keyframes breathe {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.6; }
+        }
+
+        .hero-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 5%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3rem, 6vw, 5.5rem);
+            font-weight: 900;
+            color: white;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            letter-spacing: -2px;
+        }
+
+        .hero-content .subtitle {
+            font-size: 1.4rem;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 2rem;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+        }
+
+        .hero-content .highlight {
+            display: inline-block;
+            background: linear-gradient(90deg, var(--gold), #f5d066);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .stat-item {
+            text-align: left;
+        }
+
+        .stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--gold);
+            line-height: 1;
+        }
+
+        .stat-label {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+            font-weight: 500;
+        }
+
+        .hero-image {
+            position: relative;
+        }
+
+        .image-wrapper {
+            position: relative;
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+        }
+
+        .image-wrapper::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(230, 179, 37, 0.2), rgba(74, 144, 226, 0.2));
+            z-index: 1;
+        }
+
+        .image-wrapper img {
+            width: 100%;
+            height: 600px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .floating-badge {
+            position: absolute;
+            background: white;
+            padding: 1.5rem 2rem;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+            z-index: 2;
+        }
+
+        .badge-1 {
+            top: 10%;
+            left: -5%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .badge-2 {
+            bottom: 15%;
+            right: -5%;
+            animation: float 6s ease-in-out 3s infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .badge-icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .badge-text {
+            font-weight: 700;
+            color: var(--navy);
+            font-size: 0.95rem;
+        }
+
+        .cta-group {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .btn {
+            padding: 1.3rem 3rem;
+            font-size: 1rem;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+
+        .btn-primary {
+            background: var(--gold);
+            color: var(--navy);
+            box-shadow: 0 10px 30px rgba(230, 179, 37, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 20px 40px rgba(230, 179, 37, 0.4);
+            background: #f5d066;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: white;
+            transform: translateY(-3px);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 8rem 5%;
+            background: var(--cream);
+            position: relative;
+        }
+
+        .section-header {
+            max-width: 800px;
+            margin: 0 auto 5rem;
+            text-align: center;
+        }
+
+        .section-tag {
+            display: inline-block;
+            background: rgba(230, 179, 37, 0.1);
+            color: var(--gold);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            color: var(--navy);
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-description {
+            font-size: 1.2rem;
+            color: rgba(10, 17, 40, 0.6);
+            line-height: 1.8;
+        }
+
+        .features-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2.5rem;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 3rem;
+            border-radius: 24px;
+            position: relative;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid rgba(10, 17, 40, 0.08);
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, var(--gold), var(--accent));
+            opacity: 0;
+            border-radius: 24px;
+            transition: opacity 0.4s;
+            z-index: 0;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+        }
+
+        .feature-card:hover::before {
+            opacity: 0.05;
+        }
+
+        .feature-card-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--gold), #f5d066);
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            color: var(--navy);
+            font-weight: 700;
+        }
+
+        .feature-card p {
+            color: rgba(10, 17, 40, 0.6);
+            line-height: 1.8;
+            font-size: 1rem;
+        }
+
+        /* Methodology Section */
+        .methodology {
+            padding: 8rem 5%;
+            background: var(--navy);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .methodology::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 80%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(230, 179, 37, 0.1) 0%, transparent 70%);
+        }
+
+        .methodology-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .method-visual {
+            position: relative;
+        }
+
+        .method-circle {
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(230, 179, 37, 0.2), rgba(74, 144, 226, 0.2));
+            position: relative;
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .method-item {
+            position: absolute;
+            background: white;
+            color: var(--navy);
+            padding: 1.5rem;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            font-weight: 700;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .method-item:nth-child(1) {
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .method-item:nth-child(2) {
+            top: 10%;
+            right: 10%;
+            animation-delay: 1s;
+        }
+
+        .method-item:nth-child(3) {
+            bottom: 10%;
+            left: 10%;
+            animation-delay: 2s;
+        }
+
+        .method-item:nth-child(4) {
+            bottom: 10%;
+            right: 10%;
+            animation-delay: 3s;
+        }
+
+        .method-content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 2rem;
+            line-height: 1.2;
+        }
+
+        .method-content p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 2rem;
+        }
+
+        .check-list {
+            list-style: none;
+            margin: 2rem 0;
+        }
+
+        .check-list li {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        .check-list li::before {
+            content: '✓';
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            background: var(--gold);
+            color: var(--navy);
+            border-radius: 50%;
+            font-weight: 900;
+            flex-shrink: 0;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            padding: 8rem 5%;
+            background: var(--cream);
+        }
+
+        .pricing-grid {
+            max-width: 1200px;
+            margin: 4rem auto 0;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .pricing-card {
+            background: white;
+            padding: 3rem;
+            border-radius: 24px;
+            border: 2px solid rgba(10, 17, 40, 0.08);
+            position: relative;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .pricing-card.featured {
+            background: var(--navy);
+            color: white;
+            transform: scale(1.05);
+            border: 2px solid var(--gold);
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
+        }
+
+        .pricing-badge {
+            position: absolute;
+            top: -15px;
+            right: 20px;
+            background: var(--gold);
+            color: var(--navy);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+        }
+
+        .pricing-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .price {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin: 1.5rem 0;
+        }
+
+        .price span {
+            font-size: 1.2rem;
+            font-weight: 400;
+        }
+
+        .pricing-features {
+            list-style: none;
+            margin: 2rem 0;
+        }
+
+        .pricing-features li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid rgba(10, 17, 40, 0.1);
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .pricing-card.featured .pricing-features li {
+            border-bottom-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .pricing-features li::before {
+            content: '✓';
+            color: var(--gold);
+            font-weight: 900;
+        }
+
+        .btn-pricing {
+            width: 100%;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 8rem 5%;
+            background: linear-gradient(135deg, var(--burgundy) 0%, #5d1a26 100%);
+            color: white;
+        }
+
+        .testimonials-slider {
+            max-width: 1200px;
+            margin: 4rem auto 0;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            padding: 2.5rem;
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.4s;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .testimonial-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .testimonial-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--navy);
+        }
+
+        .testimonial-info h4 {
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+        }
+
+        .testimonial-role {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        .stars {
+            color: var(--gold);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .testimonial-text {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            font-style: italic;
+        }
+
+        /* CTA Section */
+        .final-cta {
+            padding: 8rem 5%;
+            background: var(--navy);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .final-cta::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(230, 179, 37, 0.1) 0%, transparent 70%);
+        }
+
+        .cta-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .final-cta h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            font-weight: 900;
+            color: white;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .final-cta p {
+            font-size: 1.4rem;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 3rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+        }
+
+        /* WhatsApp Float */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #25D366, #20ba5a);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4);
+            z-index: 1000;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            animation: pulse-wa 2s infinite;
+        }
+
+        @keyframes pulse-wa {
+            0%, 100% {
+                box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4);
+            }
+            50% {
+                box-shadow: 0 8px 40px rgba(37, 211, 102, 0.7), 0 0 0 15px rgba(37, 211, 102, 0.1);
+            }
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        .whatsapp-float svg {
+            width: 38px;
+            height: 38px;
+            fill: white;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-image {
+                display: none;
+            }
+
+            .stats {
+                justify-content: center;
+            }
+
+            .cta-group {
+                justify-content: center;
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .methodology-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .method-visual {
+                display: none;
+            }
+
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .pricing-card.featured {
+                transform: scale(1);
+            }
+
+            .testimonials-slider {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-content">
+            <div class="logo">FRANÇAIS</div>
+            <div class="nav-links">
+                <a href="#features">Beneficios</a>
+                <a href="#methodology">Método</a>
+                <a href="#pricing">Planes</a>
+                <a href="#testimonials">Testimonios</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <h1>Domina el <span class="highlight">Francés</span> con Confianza</h1>
+                <p class="subtitle">Clases personalizadas con profesores nativos certificados. Tu camino hacia la fluidez comienza aquí.</p>
+                
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Alumnos Satisfechos</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">95%</div>
+                        <div class="stat-label">Tasa de Éxito</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Años de Experiencia</div>
+                    </div>
+                </div>
+
+                <div class="cta-group">
+                    <a href="https://wa.me/5491112345678?text=Hola,%20quiero%20información%20sobre%20las%20clases%20de%20francés" class="btn btn-primary" target="_blank">
+                        Comenzar Ahora
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M13.025 1l-2.847 2.828 6.176 6.176h-16.354v3.992h16.354l-6.176 6.176 2.847 2.828 10.975-11z"/>
+                        </svg>
+                    </a>
+                    <a href="#pricing" class="btn btn-secondary">Ver Planes</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=800&h=1000&fit=crop" alt="Aprender Francés">
+                </div>
+                <div class="floating-badge badge-1">
+                    <div class="badge-icon">🎓</div>
+                    <div class="badge-text">Primera Clase<br>GRATIS</div>
+                </div>
+                <div class="floating-badge badge-2">
+                    <div class="badge-icon">⭐</div>
+                    <div class="badge-text">Certificación<br>DELF</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-header">
+            <span class="section-tag">¿Por qué elegirnos?</span>
+            <h2 class="section-title">La experiencia que marca la diferencia</h2>
+            <p class="section-description">Metodología probada, profesores de élite y resultados garantizados para tu éxito en francés.</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-card-content">
+                    <div class="feature-icon">👨‍🏫</div>
+                    <h3>Profesores Nativos Certificados</h3>
+                    <p>Aprende con docentes francófonos titulados con más de 10 años de experiencia en enseñanza del francés como lengua extranjera.</p>
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-card-content">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Método Personalizado</h3>
+                    <p>Programa de estudios diseñado específicamente para tus objetivos, nivel y estilo de aprendizaje. Avanza a tu propio ritmo.</p>
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-card-content">
+                    <div class="feature-icon">💻</div>
+                    <h3>Modalidad Flexible</h3>
+                    <p>Clases online o presenciales según tu preferencia. Horarios adaptables a tu agenda y plataforma digital de última generación.</p>
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-card-content">
+                    <div class="feature-icon">📚</div>
+                    <h3>Recursos Premium</h3>
+                    <p>Acceso ilimitado a biblioteca digital, ejercicios interactivos, videos exclusivos y material didáctico actualizado constantemente.</p>
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-card-content">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Preparación DELF/DALF</h3>
+                    <p>Programa especializado para certificaciones oficiales reconocidas internacionalmente. Tasa de aprobación del 98%.</p>
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-card-content">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Resultados Comprobados</h3>
+                    <p>Metodología inmersiva que garantiza resultados visibles desde el primer mes. Miles de estudiantes satisfechos nos avalan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology Section -->
+    <section class="methodology" id="methodology">
+        <div class="methodology-grid">
+            <div class="method-visual">
+                <div class="method-circle">
+                    <div class="method-item">🎧 Inmersión</div>
+                    <div class="method-item">💬 Conversación</div>
+                    <div class="method-item">✍️ Escritura</div>
+                    <div class="method-item">📖 Lectura</div>
+                </div>
+            </div>
+
+            <div class="method-content">
+                <span class="section-tag" style="background: rgba(230, 179, 37, 0.2);">Nuestro Método</span>
+                <h2>Aprende francés de forma natural y efectiva</h2>
+                <p>Nuestro método combina técnicas de inmersión lingüística con tecnología educativa de vanguardia, garantizando un aprendizaje rápido y duradero.</p>
+                
+                <ul class="check-list">
+                    <li>Clases 100% en francés desde el nivel principiante</li>
+                    <li>Enfoque comunicativo con situaciones reales</li>
+                    <li>Feedback personalizado en cada sesión</li>
+                    <li>Práctica intensiva de pronunciación</li>
+                    <li>Acceso a comunidad de estudiantes</li>
+                    <li>Seguimiento continuo de tu progreso</li>
+                </ul>
+
+                <a href="https://wa.me/5491112345678?text=Quiero%20conocer%20más%20sobre%20el%20método%20de%20enseñanza" class="btn btn-primary" target="_blank">
+                    Descubrir el Método
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="section-header">
+            <span class="section-tag">Planes</span>
+            <h2 class="section-title">Elige el plan perfecto para ti</h2>
+            <p class="section-description">Opciones flexibles para todos los presupuestos. Primera clase gratis sin compromiso.</p>
+        </div>
+
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>Básico</h3>
+                <div class="price">$150<span>/mes</span></div>
+                <ul class="pricing-features">
+                    <li>4 clases grupales al mes</li>
+                    <li>Grupos reducidos (máx. 6)</li>
+                    <li>Material digital incluido</li>
+                    <li>Acceso a plataforma</li>
+                    <li>Certificado de asistencia</li>
+                </ul>
+                <a href="https://wa.me/5491112345678?text=Me%20interesa%20el%20Plan%20Básico" class="btn btn-secondary btn-pricing" target="_blank">Elegir Plan</a>
+            </div>
+
+            <div class="pricing-card featured">
+                <div class="pricing-badge">Más Popular</div>
+                <h3>Premium</h3>
+                <div class="price">$280<span>/mes</span></div>
+                <ul class="pricing-features">
+                    <li>8 clases personalizadas</li>
+                    <li>Horarios 100% flexibles</li>
+                    <li>Material premium impreso</li>
+                    <li>Soporte 24/7</li>
+                    <li>Preparación DELF incluida</li>
+                    <li>Sesiones de conversación extra</li>
+                </ul>
+                <a href="https://wa.me/5491112345678?text=Me%20interesa%20el%20Plan%20Premium" class="btn btn-primary btn-pricing" target="_blank">Elegir Plan</a>
+            </div>
+
+            <div class="pricing-card">
+                <h3>Intensivo</h3>
+                <div class="price">$450<span>/mes</span></div>
+                <ul class="pricing-features">
+                    <li>16 clases individuales</li>
+                    <li>Profesor dedicado</li>
+                    <li>Todo el material incluido</li>
+                    <li>Inmersión cultural virtual</li>
+                    <li>Garantía de resultados</li>
+                    <li>Clases ilimitadas de conversación</li>
+                </ul>
+                <a href="https://wa.me/5491112345678?text=Me%20interesa%20el%20Plan%20Intensivo" class="btn btn-secondary btn-pricing" target="_blank">Elegir Plan</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-header">
+            <span class="section-tag" style="background: rgba(230, 179, 37, 0.2);">Testimonios</span>
+            <h2 class="section-title">Historias de éxito</h2>
+            <p class="section-description">Lo que dicen nuestros estudiantes sobre su experiencia</p>
+        </div>
+
+        <div class="testimonials-slider">
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">MG</div>
+                    <div class="testimonial-info">
+                        <h4>María González</h4>
+                        <div class="testimonial-role">Ingeniera • Nivel B2</div>
+                    </div>
+                </div>
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"En 8 meses pasé de no saber nada a aprobar el DELF B1. Los profesores son increíbles y el método realmente funciona. Ahora trabajo en París gracias a ellos."</p>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">JR</div>
+                    <div class="testimonial-info">
+                        <h4>Javier Rodríguez</h4>
+                        <div class="testimonial-role">Empresario • Nivel C1</div>
+                    </div>
+                </div>
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"Probé varios institutos antes, pero aquí encontré lo que buscaba. Clases dinámicas, profesores nativos y resultados comprobables. Totalmente recomendable."</p>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">CM</div>
+                    <div class="testimonial-info">
+                        <h4>Carla Martínez</h4>
+                        <div class="testimonial-role">Estudiante • Nivel B1</div>
+                    </div>
+                </div>
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"La flexibilidad de horarios y la calidad de las clases online son excepcionales. Puedo estudiar desde casa sin perder calidad educativa. ¡Lo mejor!"</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="cta-content">
+            <h2>¿Listo para hablar francés con confianza?</h2>
+            <p>Agenda tu primera clase gratuita hoy y descubre por qué somos la mejor opción</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/5491112345678?text=Quiero%20agendar%20mi%20clase%20gratis%20de%20francés" class="btn btn-primary" target="_blank">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                    </svg>
+                    Clase Gratis por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5491112345678?text=Hola,%20quiero%20información%20sobre%20las%20clases%20de%20francés" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a>
+</body>
+</html>
+                    
